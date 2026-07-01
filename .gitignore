@@ -1,0 +1,19 @@
+# Build artifacts
+build/
+.gradle/
+.DS_Store
+
+# Local editor / session config
+.claude/
+
+# Session & design docs — kept local, not published (this repo is code + README only)
+CLAUDE.md
+WORKLOG.md
+allowlist_commands.md
+AMENDMENT-01-FINDINGS.md
+AMENDMENT-01-policyupdate-diff-and-negative-tests.md
+decisions-and-rationale.md
+security-model-note.md
+rfc-policy-co-commit.md
+V1__Co-Committing_Access_Policy_with_Schema_Changes_in_Iceberg_REST_Catalog.md
+context/
